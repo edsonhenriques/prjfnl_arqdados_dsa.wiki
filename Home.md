@@ -1,3 +1,4 @@
+# Documentação do Projeto Final: EcoData Analytics
 ### 1. Visão Geral do Projeto
 Este projeto descreve a arquitetura de dados proposta para a empresa EcoData Analytics, uma companhia especializada em análise de dados ambientais. O objetivo principal é desenvolver uma solução escalável para lidar com um volume crescente de dados, permitindo a expansão dos serviços de consultoria e a implementação de análises preditivas.
 
